@@ -30,8 +30,8 @@ Before this I worked on edge-based IoT frameworks for healthcare, multi-omics an
 
 | Year | Paper | Venue |
 | --- | --- | --- |
-| 2026 | **The Person Behind the Signal: Subject-Conditioned Multimodal Emotion Recognition**<br>Pratyusha Mitra, Maitreya Maity, U Deva Priyakumar | ICVGIP 2026 |
-| 2025 | **Wearable Multi-Sensor System for Human Activity Recognition using Fusion-based Deep Learning**<br>Pratyusha Mitra, Hasan Quadri, Krishna Prakash Bella, Varsha Kiron, Maitreya Maity, Deva Priyakumar | IEEE INDISCON 2025 |
+| 2026 | **The Person Behind the Signal: Subject-Conditioned Multimodal Emotion Recognition**<br>Pratyusha Mitra, Maitreya Maity, U Deva Priyakumar | [ICVGIP 2026](https://icvgip.in/2026/) |
+| 2025 | **Wearable Multi-Sensor System for Human Activity Recognition using Fusion-based Deep Learning**<br>Pratyusha Mitra, Hasan Quadri, Krishna Prakash Bella, Varsha Kiron, Maitreya Maity, Deva Priyakumar | [IEEE INDISCON 2025](https://www.ieeeindiscon.org) |
 
 ## 🛠️ Skills
 
