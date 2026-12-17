@@ -50,6 +50,7 @@ Before this I worked on edge-based IoT frameworks for healthcare, multi-omics an
 
 | Project | Description |
 | --- | --- |
+| [**SIMOF-Net**](https://github.com/pratyusha-code/SIMOF-Net) | Subject-conditioned multimodal emotion recognition from eye, gaze, pupil and physiological signals (ICVGIP 2026); [project page](https://pratyusha-code.github.io/projects/simof-net/) |
 | [**indoml2026-noise-event-challenge**](https://github.com/pratyusha-code/indoml2026-noise-event-challenge) | Datathon@IndoML 2026: noise-event detection (CRNN) and removal (pretrained GTCRN) in Indic speech from the Vaani corpus |
 | [**IS-medi-mqm**](https://github.com/pratyusha-code/IS-medi-mqm) | Term-level evaluation of medical machine translation into Bengali, Tamil and Telugu |
 | [**BIO-CAS-2022-Respiratory-Sound**](https://github.com/pratyusha-code/BIO-CAS-2022-Respiratory-Sound) | CNN classifiers on Mel spectrograms for the IEEE BioCAS 2022 respiratory sound challenge |
